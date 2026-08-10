@@ -1,8 +1,8 @@
 # networkwalks-B082-week1-Cybersecurity-lab-setup
-🔹 Project: Cybersecurity Virtual Lab Environment
+Project: Cybersecurity Virtual Lab Environment
 I successfully completed Week 1 of my Cybersecurity Lab Setup as part of my learning journey with NetworkWalks.
 The objective of this project was to build a safe and isolated virtual environment using VirtualBox and Kali Linux for cybersecurity practice, networking exercises, vulnerability assessment, and security testing.
-🛠️ Steps Completed
+Steps Completed
 Step 1: Install 7-Zip
 Installed 7-Zip to extract compressed virtual machine files and other cybersecurity lab resources.
 Step 2: Install VirtualBox
@@ -45,7 +45,7 @@ IP address is assigned
 Internet/network connectivity works
 VirtualBox configuration is stable
 Snapshot is available
-🎯 What I Learned
+What I Learned
 Through this project, I gained practical experience with:
 Virtual machine deployment
 VirtualBox configuration
@@ -55,10 +55,10 @@ IP addressing and troubleshooting
 Kali Linux environment setup
 Basic network connectivity testing
 Creating a controlled cybersecurity lab
-🚀 Outcome
+Outcome
 The Cybersecurity Virtual Lab Environment is successfully configured and ready for upcoming hands-on exercises, including networking, security monitoring, vulnerability assessment, and other cybersecurity practical activities.
 Project: Cybersecurity Lab Setup
 Organization: NetworkWalks
 Week: 1
 Focus: Virtualization, Networking & Kali Linux
-Status: ✅ Completed
+Status: Completed

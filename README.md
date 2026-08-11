@@ -1,50 +1,33 @@
 
-waqaskarimccie
-Cybersecurity-Lab-Setup1
-Repository navigation
-Code
-Issues
-Pull requests
-Agents
-Actions
-Projects
-Isolated virtual lab built with VirtualBox and Kali Linux for cybersecurity testing and penetration testing practice.
-
-1 star
-1 fork
-0 watching
-1 branch
-0 tags
-Activity
-Public repository
-Name		
-waqaskarimccie
-waqaskarimccie
-Update README.md
-4496d71
- · 
-46 minutes ago
-1-screenshot-title-image.png
-Add files via upload
-5 hours ago
-2-screenshot-network-settings-1.png
-Add files via upload
-5 hours ago
-3-screenshot-kali-linux.png
-Add files via upload
-5 hours ago
-4-screenshot-kali-network-settings.png
-Add files via upload
-5 hours ago
-README.md
-Update README.md
-46 minutes ago
-Repository files navigation
-README
 🔐 Cybersecurity Lab Environment Setup
 Building an isolated virtual lab for penetration testing and ethical hacking practice
+  Skill Cybersecurity
 
-           
+Network
+
+10.0.0.0/24
+
+Ver
+
+Virtualbox v7.2
+
+Penetration Testing
+
+NetworkWalks
+
+Kali Linux
+
+Skill Virtualization
+
+v2026.2
+
+Skill Linux
+
+GitHub
+
+Ethical Hacking
+
+Waqas Karim CCIE
 
 📌 Project Overview
 This project focuses on setting up a virtual cybersecurity and penetration-testing laboratory using VirtualBox and Kali Linux.
